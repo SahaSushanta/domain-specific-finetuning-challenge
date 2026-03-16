@@ -1,0 +1,10 @@
+transformers
+datasets
+evaluate
+torch
+pandas
+sentencepiece
+sacrebleu
+pytorch-lightning
+openpyxl
+accelerate
